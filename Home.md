@@ -9,3 +9,5 @@
  #  Тестирование 
 [Здесь](https://github.com/KSe18/kalinina/blob/main/тестирование.docx)
  #  Wiki документация:
+[Здесь](https://github.com/KSe18/kalinina/wiki/Проект-Информационный-ресурс-«Выбор-врача».)
+ # Readme:  
