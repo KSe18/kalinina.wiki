@@ -1,4 +1,11 @@
  # Техническое задание:
-[[здесь]]((https://github.com/KSe18/kalinina/blob/main/Техническое%20задание.docx))
- # Диаграмма вариантов использования
-[![]](https://github.com/KSe18/kalinina/blob/main/вариантов%20использования.png)
+[Здесь](https://github.com/KSe18/kalinina/blob/main/Техническое%20задание.docx)
+ # Диаграмма вариантов использования:
+![](https://github.com/KSe18/kalinina/blob/main/вариантов%20использования.png)
+ # Диаграмма классов:
+![](https://github.com/KSe18/kalinina/blob/main/диаграмма%20классов.png)
+ # Тестовый граф
+![здесь](https://github.com/KSe18/kalinina/blob/main/тестовый%20граф.png) 
+ #  Тестирование 
+[Здесь](https://github.com/KSe18/kalinina/blob/main/тестирование.docx)
+ #  Wiki документация:
