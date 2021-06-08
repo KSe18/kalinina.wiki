@@ -4,7 +4,9 @@
 ![](https://github.com/KSe18/kalinina/blob/main/вариантов%20использования.png)
  # Диаграмма классов:
 ![](https://github.com/KSe18/kalinina/blob/main/диаграмма%20классов.png)
-# блок-схема:
+ # Диаграмма компонентов:
+![](https://github.com/KSe18/kalinina/blob/main/компоненты.png)
+ # блок-схема:
 ![](https://github.com/KSe18/kalinina/blob/main/блок%20схема.png)
  # Тестовый граф
 ![здесь](https://github.com/KSe18/kalinina/blob/main/тестовый%20граф.png) 
